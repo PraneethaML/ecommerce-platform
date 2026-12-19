@@ -1,0 +1,13 @@
+{
+  "name": "ecommerce",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": { "moby": false }
+  },
+  "forwardPorts": [8080, 5173],
+  "customizations": {
+    "vscode": {
+      "extensions": ["GitHub.copilot-chat", "ms-azuretools.vscode-docker"]
+    }
+  }
+}
